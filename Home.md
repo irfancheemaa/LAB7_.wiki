@@ -58,5 +58,7 @@ d. Video link
 e. Conclusion 
 
 ---i. What you have learned from the ICP
+------ From the first question we can confirm that changing few parameters can improve the accuracy of the model depending of which model is used. For the second question learning how to efficiently clean data and apply tokenization, pos, stemming, lemmatization, NER and Trigrams and how it changes the dataset.  
 
----ii.What the challengeyou have faced
+---ii.What the challenge you have faced
+-----The most difficult part was how to effectively clean the data. 
