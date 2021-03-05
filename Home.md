@@ -54,7 +54,7 @@ c. Design/ implementation(include screenshots with explanations)
 15. Creating Trigrams from the words
 ![](https://github.com/irfancheemaa/LAB7_/blob/main/screenshots/15.PNG)
 d. Video link 
-
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=72af042b-e499-420f-83a0-ace2014c9aea
 e. Conclusion 
 
 ---i. What you have learned from the ICP
